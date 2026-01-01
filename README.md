@@ -55,9 +55,13 @@ How to Use
 1. Install the required dependencies:
 pip install pandas numpy matplotlib seaborn scikit-learn
 2. Open the Jupyter Notebooks to explore the code and analysis:
+
+ 
  Author
 
 Muhammad Usama
 
  https://www.linkedin.com/in/muhammad-usama-noonari-98a011328/
+
+ 
  muhamadusamanoonari-coder.github.io/muhammad.github.io/
